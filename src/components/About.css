@@ -1,0 +1,94 @@
+.about { padding-bottom: 0; }
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  gap: clamp(30px, 6vw, 90px);
+  align-items: start;
+  padding-bottom: clamp(56px, 8vw, 96px);
+}
+
+.about h2 {
+  font-size: var(--step-4);
+  margin-top: 0.5em;
+  color: var(--wine-deep);
+}
+
+.about .lede {
+  margin-top: 1.2em;
+  font-size: var(--step-1);
+  color: var(--ink-soft);
+}
+
+.about__quote {
+  margin: 1.8em 0;
+  padding-left: 1.2em;
+  border-left: 3px solid var(--gold);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-1);
+  color: var(--wine-deep);
+}
+
+.about__body {
+  color: var(--ink-soft);
+}
+
+/* Tape-measure timeline */
+.tape {
+  position: relative;
+  padding-left: 34px;
+  border-left: 2px solid var(--wine);
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+.tape::before {
+  /* tick marks like a measuring tape */
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--gold) 0px,
+    var(--gold) 1px,
+    transparent 1px,
+    transparent 12px
+  );
+}
+
+.tape__item {
+  position: relative;
+}
+.tape__mark {
+  position: absolute;
+  left: -34px;
+  top: -2px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--wine);
+  color: var(--paper-raised);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tape__item h3 {
+  font-size: var(--step-0);
+  color: var(--ink);
+}
+.tape__item p {
+  margin-top: 0.5em;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  max-width: 42ch;
+}
+
+@media (max-width: 900px) {
+  .about__grid { grid-template-columns: 1fr; }
+}

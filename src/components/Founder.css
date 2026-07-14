@@ -1,0 +1,94 @@
+.founder {
+  background: var(--wine-tint);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.founder__grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: clamp(30px, 6vw, 80px);
+  align-items: center;
+}
+
+.founder__frame {
+  position: relative;
+  max-width: 300px;
+}
+.founder-mark {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: 0 24px 46px -18px rgba(var(--shadow-color), 0.5);
+}
+.founder__tag {
+  position: absolute;
+  bottom: -14px;
+  right: -10px;
+  background: var(--paper-raised);
+  border: 1px solid var(--line-soft);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+  transform: rotate(4deg);
+  box-shadow: 0 8px 18px -10px rgba(var(--shadow-color), 0.4);
+}
+
+.founder__copy h2 {
+  margin-top: 0.4em;
+  font-size: var(--step-3);
+  color: var(--wine-deep);
+}
+.founder__role {
+  margin-top: 0.4em;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.04em;
+  color: var(--wine);
+  text-transform: uppercase;
+}
+.founder__body {
+  margin-top: 1.3em;
+  color: var(--ink-soft);
+  max-width: 58ch;
+}
+.founder__mission {
+  margin-top: 1.6em;
+  padding: 1.3em 1.5em;
+  background: var(--paper-raised);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-0);
+  color: var(--wine-deep);
+  max-width: 58ch;
+}
+
+@media (max-width: 860px) {
+  .founder__grid { grid-template-columns: 1fr; }
+  .founder__frame { margin: 0 auto; }
+}
+
+.founder__frame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.founder__image {
+  width: 100%;
+  max-width: 420px;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  border: 6px solid #fff;
+  transition: transform 0.3s ease;
+}
+
+.founder__image:hover {
+  transform: scale(1.03);
+}

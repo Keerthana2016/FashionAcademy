@@ -1,0 +1,37 @@
+:root {
+  /* --- Color: navy & white academy palette, matched to the SOWTHAS logo --- */
+  --ink: #10173c;
+  --ink-soft: #4c5372;
+  --paper: #ffffff;
+  --paper-raised: #ffffff;
+  --wine: #0c1a72;           /* brand navy (sampled from logo) */
+  --wine-deep: #070f4d;      /* deeper navy for dark blocks */
+  --wine-tint: #eef0fa;      /* pale navy tint for section backgrounds */
+  --blush: #eef0fa;
+  --gold: #c99a3b;
+  --gold-soft: #e4c784;
+  --grid-line: rgba(12, 26, 114, 0.07);
+  --line-soft: rgba(12, 26, 114, 0.13);
+  --shadow-color: 10, 20, 60;
+
+  /* --- Type --- */
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Manrope", -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem);
+  --step-2: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem);
+  --step-3: clamp(1.9rem, 1.6rem + 1.3vw, 2.6rem);
+  --step-4: clamp(2.5rem, 2rem + 2.2vw, 3.8rem);
+  --step-5: clamp(3.2rem, 2.4rem + 3.6vw, 5.4rem);
+
+  --container: 1240px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 22px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
